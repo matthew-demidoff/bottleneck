@@ -30,7 +30,11 @@ a {
 
 .logo {
   display: block;
-  width: 250px;
+  width: 290px;
+  max-width: calc(100% - 16px);
+  height: 73.529412px;
+  object-fit: contain;
+  object-position: left center;
   margin: 0 0 8px 16px;
 }
 
